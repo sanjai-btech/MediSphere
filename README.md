@@ -5,6 +5,15 @@
 > A healthcare command center designed to provide hospitals and healthcare administrators with a unified view of capacity, resource utilization, emergency situations, and AI-assisted decision support.
 
 ---
+# MediSphere
+
+### 🚀 Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-MediSphere-blue?style=for-the-badge)](https://medisphere-brown.vercel.app/)
+
+**MediSphere** is an AI-powered multi-hospital resource optimization platform designed to help coordinate hospital capacity, ICU availability, ambulances, emergency cases, and resource redistribution.
+
+🔗 **Live Website:** https://medisphere-brown.vercel.app/
 
 ## 🚀 Overview
 
